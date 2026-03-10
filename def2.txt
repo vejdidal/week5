@@ -1,0 +1,20 @@
+A=[
+   '12:16 ABD ve İsrail İrana saldırdı! Netanyahudan ilk açıklama' ,
+    '11:42 İsrail ve ABD İranı vurdu! Hamaney nereye götürüldü?' ,
+    '11:12 Hem saldırganlar, hem korkaklar! Terörist İsrail, Lübnan sınırına askeri birlik konuşlandırdı' ,
+    "11:05 THY'den kritik İran kararı: Uçuşlar hakkında açıklama " ,
+    "10:49 Engelli ve eski hükümlüler için hibe desteği başvuruları başladı" ,
+    "10:30 Terörist İsrail İran'a saldırdı! Azizi: İsrail saldırılarına misilleme yapacağız" ,
+    "10:18 Yol geçen hanı olduk! Edirne ve Kırklareli'nde 11 düzensiz göçmen yakalandı" ,
+    "10:00 MGM haritayı güncelledi: Kar ve sağanak yağış geri dönüyor!"
+]
+
+url='https://www.milligazete.com.tr/arsiv/2021-07-'
+arr=[]
+
+for i in range(1,31,1):
+
+    if i<10:
+        print(url+'0'+str(i))
+    else:
+        print(url+str(i))
